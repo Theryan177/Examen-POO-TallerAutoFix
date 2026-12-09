@@ -145,7 +145,6 @@ public class Ejercicios2 {
             Empleado emp = (Empleado) ev;
             System.out.println("Empleado: " + emp.getNombre() + " (" + emp.puesto() + ")");
             System.out.println("Evaluación: " + ev.evaluar());
-
         }
     }
 }
